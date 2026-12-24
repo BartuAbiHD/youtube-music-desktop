@@ -14,3 +14,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Lyrics, themes, scripts, global shortcuts and local API
 - Automatic updates from GitHub releases
 - Hide chosen artists from YouTube Music
+- Interface in 14 languages (Chuvash and Luganda partially)
