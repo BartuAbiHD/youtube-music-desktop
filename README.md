@@ -14,6 +14,7 @@ YouTube Music Desktop is a lightweight desktop application for YouTube Music on 
 - 🎨 Themes, custom scripts and global shortcuts
 - 🔗 `ytmd://` links, local HTTP API, Last.fm and ListenBrainz scrobbling
 - 🔄 Automatic updates from GitHub releases
+- 🙈 Hide artists you do not want to see
 
 ## Installation
 
